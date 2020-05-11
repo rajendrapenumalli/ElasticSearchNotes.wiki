@@ -12,6 +12,9 @@
 * Basic Concepts Of Elastic Search
 * RDBMS Equivalents in Elastic Search 
 
+#### Base URL
+* http://localhost:9200
+
 | S.No | ES | RDBMS |    
 | --- | --- | --- |
 | 1 | Cluster | Database |
