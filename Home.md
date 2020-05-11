@@ -8,7 +8,8 @@
   * The index is a collection of documents that have similar characteristics.
     * Eg:
       * Customer data
-      * Product information  
+      * Product information
+  * Elasticsearch uses document definitions that act as tables.  
 * DB Type
 * Basic Concepts Of Elastic Search
 * RDBMS Equivalents in Elastic Search 
