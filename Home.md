@@ -18,7 +18,9 @@
 ### Lucene
 * Is an open-source Java full-text search library which makes it easy to add search functionality to an application or website
 * Lucene is a library written in Java
-
+* Lucene library has methods written in Java which are optimized for different search strategies. 
+* Lucene is the most popular search library ever created
+* Reference: https://github.com/jmaciasluque/hello-lucene/blob/master/src/main/java/me/juanmacias/HelloLucene.java
 #### Base URL
 * http://localhost:9200
 
