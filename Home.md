@@ -50,6 +50,16 @@
 *  Read Document
 
 ![Elastic_Search_Internal_org](https://github.com/rajendrapenumalli/ElasticSearchNotes/blob/master/Elastic_Search_Internal_org.png)
+
+
+### REST API:
+* Restful APIs are used to interact with ElasticSearch
+* To get a list of all available indices in your elasticsearch, 
+  * use the following URL :
+http://localhost:9200/_cat/indices
+* The generic pattern used to make a RESTful call is as shown below:
+* **REST API Format** : http://host:port/[index]/[type]/[_action/id]
+* Example: http://localhost:9200/company/employee/_search
 #### Operations that We can perform on Elasticsearch
 *  Create an index
 *  Create a document
@@ -59,3 +69,4 @@
 ### References:
 * https://medium.com/@2arunpmohan 
 * https://dzone.com/articles/23-useful-elasticsearch-example-queries
+* https://medium.com/@ashish_fagna/getting-started-with-elasticsearch-creating-indices-inserting-values-and-retrieving-data-e3122e9b12c6
