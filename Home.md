@@ -45,7 +45,7 @@
 *  **Put Mapping API**: Used to override default choices and define the mapping.
 ####  Elastic Internal Organization
 *  Create Index
-*  Mapping Type
+*  Mapping Type   : Mapping is nothing but the schema for the documents in Elasticsearch
 *  Create Document
 *  Read Document
 
