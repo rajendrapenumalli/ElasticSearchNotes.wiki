@@ -17,6 +17,7 @@
 * RDBMS Equivalents in Elastic Search 
 ### Lucene
 * Is an open-source Java full-text search library which makes it easy to add search functionality to an application or website
+* Lucene is a library written in Java
 
 #### Base URL
 * http://localhost:9200
