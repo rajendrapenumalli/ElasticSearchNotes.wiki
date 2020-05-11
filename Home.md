@@ -1,4 +1,5 @@
 ### Welcome to the Elastic Search Notes wiki!
+![ES.png](https://github.com/rajendrapenumalli/ElasticSearchNotes/blob/master/ES.png)
 * Introduction
   * Elasticsearch (ES) is one such NoSQL distributed database.
   * If data is huge then RDBMS will work slowly 
