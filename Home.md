@@ -11,7 +11,7 @@
       * Customer data
       * Product information
   * Elasticsearch uses document definitions that act as tables.
-  * Elasticsearch is a full-text searching engine that stores schema-free JSON documents
+  * Elasticsearch is a **full-text searching engine** that stores **schema-free** JSON documents
 * DB Type : Document based NoSQL DB
 * Basic Concepts Of Elastic Search
 * RDBMS Equivalents in Elastic Search 
