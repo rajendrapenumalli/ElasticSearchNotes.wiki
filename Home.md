@@ -25,7 +25,7 @@
 | 5 | Field | Column |
 | 6 | Document | Row |
 
-#### Every feature of Elasticsearch is exposed as a REST API:
+#### Every feature of Elasticsearch is exposed as a REST API which is accessed by JSON over HTTP:
 *  **Index API**: Used to document the index.
 *  **Get API**: Used to retrieve the document.
 *  **Search API**: Used to submit your query and get a result.
