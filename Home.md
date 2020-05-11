@@ -21,6 +21,11 @@
 * Lucene library has methods written in Java which are optimized for different search strategies. 
 * Lucene is the most popular search library ever created
 * Reference: https://github.com/jmaciasluque/hello-lucene/blob/master/src/main/java/me/juanmacias/HelloLucene.java
+
+### Elastic Search Installation(Docker Way)
+* docker pull docker.elastic.co/elasticsearch/elasticsearch:7.6.2
+* docker run -p 9200:9200 -p 9300:9300 -e "discovery.type=single-node" docker.elastic.co/elasticsearch/elasticsearch:7.6.2
+
 #### Base URL
 * http://localhost:9200
 
@@ -43,4 +48,5 @@
 
 
 ### References:
-https://dzone.com/articles/23-useful-elasticsearch-example-queries
+* https://medium.com/@2arunpmohan 
+* https://dzone.com/articles/23-useful-elasticsearch-example-queries
