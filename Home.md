@@ -43,15 +43,19 @@
 *  **Get API**: Used to retrieve the document.
 *  **Search API**: Used to submit your query and get a result.
 *  **Put Mapping API**: Used to override default choices and define the mapping.
+####  Elastic Internal Organization
+*  Create Index
+*  Mapping Type
+*  Create Document
+*  Read Document
 
+![Elastic_Search_Internal_org](https://github.com/rajendrapenumalli/ElasticSearchNotes/blob/master/Elastic_Search_Internal_org.png)
 #### Operations that We can perform on Elasticsearch
 *  Create an index
 *  Create a document
 *  Read a document
 *  Update a document
 *  Delete a document
-
-
 ### References:
 * https://medium.com/@2arunpmohan 
 * https://dzone.com/articles/23-useful-elasticsearch-example-queries
