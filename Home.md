@@ -1,7 +1,7 @@
 ### Welcome to the Elastic Search Notes wiki!
 * Introduction
   * Elasticsearch (ES) is one such NoSQL distributed database.
-  * If Data is hug then RDBMS will work slowly 
+  * If data is huge then RDBMS will work slowly 
   * NoSQL is the alternative to have low response time and high performance.
   * Elasticsearch is a near-real-time search platform.
   * The index is a collection of documents that have similar characteristics.
