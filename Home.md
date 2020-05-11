@@ -59,7 +59,12 @@
 http://localhost:9200/_cat/indices
 * The generic pattern used to make a RESTful call is as shown below:
 * **REST API Format** : http://host:port/[index]/[type]/[_action/id]
-* Example: http://localhost:9200/company/employee/_search
+* Example: 
+  * http://localhost:9200/company/employee/_search
+  * http://localhost:9200/company/employee/_search
+  * http://localhost:9200/vehicles/car/_search
+  * http://localhost:9200/vehicles/bike/_search
+  * http://localhost:9200/vehicles/truck/_search
 #### Operations that We can perform on Elasticsearch
 *  Create an index
 *  Create a document
