@@ -44,7 +44,12 @@
 *  **Search API**: Used to submit your query and get a result.
 *  **Put Mapping API**: Used to override default choices and define the mapping.
 
-
+#### Operations that We can perform on Elasticsearch
+*  Create an index
+*  Create a document
+*  Read a document
+*  Update a document
+*  Delete a document
 
 
 ### References:
