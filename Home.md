@@ -2,6 +2,7 @@
 ![ES.png](https://github.com/rajendrapenumalli/ElasticSearchNotes/blob/master/ES.png)
 * Introduction
   * Elasticsearch (ES) is one such NoSQL distributed database.
+  * Search engine build on top of **Lucene**.
   * If data is huge then RDBMS will work slowly 
   * NoSQL is the alternative to have low response time and high performance.
   * Elasticsearch is a near-real-time search platform.
@@ -9,10 +10,13 @@
     * Eg:
       * Customer data
       * Product information
-  * Elasticsearch uses document definitions that act as tables.  
-* DB Type
+  * Elasticsearch uses document definitions that act as tables.
+  * **Capable full text search solution**  
+* DB Type : Document based NoSQL DB
 * Basic Concepts Of Elastic Search
 * RDBMS Equivalents in Elastic Search 
+### Lucene
+* Is an open-source Java full-text search library which makes it easy to add search functionality to an application or website
 
 #### Base URL
 * http://localhost:9200
