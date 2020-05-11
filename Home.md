@@ -1,5 +1,13 @@
 ### Welcome to the Elastic Search Notes wiki!
 * Introduction
+  * Elasticsearch (ES) is one such NoSQL distributed database.
+  * If Data is hug then RDBMS will work slowly 
+  * NoSQL is the alternative to have low response time and high performance.
+  * Elasticsearch is a near-real-time search platform.
+  * The index is a collection of documents that have similar characteristics.
+    * Eg:
+      * Customer data
+      * Product information  
 * DB Type
 * Basic Concepts Of Elastic Search
 * RDBMS Equivalents in Elastic Search 
@@ -13,3 +21,14 @@
 | 5 | Field | Column |
 | 6 | Document | Row |
 
+#### Every feature of Elasticsearch is exposed as a REST API:
+*  **Index API**: Used to document the index.
+*  **Get API**: Used to retrieve the document.
+*  **Search API**: Used to submit your query and get a result.
+*  **Put Mapping API**: Used to override default choices and define the mapping.
+
+
+
+
+### References:
+https://dzone.com/articles/23-useful-elasticsearch-example-queries
