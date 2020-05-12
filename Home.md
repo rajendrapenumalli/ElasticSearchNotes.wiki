@@ -42,13 +42,6 @@
 * MySQL => Databases => Tables => Rows/Columns
 * ElasticSearch => Indices => Types => Documents with Properties
 
-
-
-#### Every feature of Elasticsearch is exposed as a REST API which is accessed by JSON over HTTP:
-*  **Index API**: Used to document the index.
-*  **Get API**: Used to retrieve the document.
-*  **Search API**: Used to submit your query and get a result.
-*  **Put Mapping API**: Used to override default choices and define the mapping.
 ####  Elastic Internal Organization
 *  Create Index
 *  Mapping Type   : Mapping is nothing but the schema for the documents in Elasticsearch
@@ -59,6 +52,11 @@
 
 
 ### REST API:
+##### Every feature of Elasticsearch is exposed as a REST API which is accessed by JSON over HTTP:
+*  **Index API**: Used to document the index.
+*  **Get API**: Used to retrieve the document.
+*  **Search API**: Used to submit your query and get a result.
+*  **Put Mapping API**: Used to override default choices and define the mapping.
 * Restful APIs are used to interact with ElasticSearch
 * To get a list of all available indices in your elasticsearch, 
   * use the following URL :
