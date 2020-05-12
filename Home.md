@@ -33,10 +33,16 @@
 | --- | --- | --- |
 | 1 | Cluster | Database |
 | 2 | Shard | Shard |
-| 3 | Mapping | Table Schema |
+| 3 | Type Mapping | Table Schema |
 | 4 | Index | Table |
 | 5 | Field | Column |
 | 6 | Document | Row |
+
+### Another way of analogy
+* MySQL => Databases => Tables => Rows/Columns
+* ElasticSearch => Indices => Types => Documents with Properties
+
+
 
 #### Every feature of Elasticsearch is exposed as a REST API which is accessed by JSON over HTTP:
 *  **Index API**: Used to document the index.
