@@ -80,11 +80,22 @@ http://localhost:9200/_cat/indices
 ### Query DSL
 * Query-DSL is a JSON interface provided by Elasticsearch to write queries in the JSON format.
 * Allows to write any query that one may write in Lucene.
+##### Syntax:
+* Query-DSL syntax:
+```
+{
+"query": {},
+"from": 0,
+"size": 20,
+"_source": ["field1","field2"]
+}
+```
 
 ### Algorithems
 Tf–idf or TFIDF, short for term frequency–inverse document frequency
 
 ### References:
+* https://gist.github.com/ruanbekker/e8a09604b14f37e8d2f743a87b930f93#ingest-documents-into-elasticsearch
 * https://medium.com/@2arunpmohan 
 * https://dzone.com/articles/23-useful-elasticsearch-example-queries
 * https://medium.com/@ashish_fagna/getting-started-with-elasticsearch-creating-indices-inserting-values-and-retrieving-data-e3122e9b12c6
