@@ -79,7 +79,7 @@ http://localhost:9200/_cat/indices
 
 ### Query DSL
 * Query-DSL is a JSON interface provided by Elasticsearch to write queries in the JSON format.
-* Allows to write any query that you may write in Lucene.
+* Allows to write any query that one may write in Lucene.
 
 ### Algorithems
 Tf–idf or TFIDF, short for term frequency–inverse document frequency
