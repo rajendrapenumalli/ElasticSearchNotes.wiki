@@ -71,7 +71,12 @@ http://localhost:9200/_cat/indices
 *  Read a document
 *  Update a document
 *  Delete a document
+
+### Algorithems
+Tf–idf or TFIDF, short for term frequency–inverse document frequency
+
 ### References:
 * https://medium.com/@2arunpmohan 
 * https://dzone.com/articles/23-useful-elasticsearch-example-queries
 * https://medium.com/@ashish_fagna/getting-started-with-elasticsearch-creating-indices-inserting-values-and-retrieving-data-e3122e9b12c6
+* https://dzone.com/articles/elastic-search-advantages-case-studies-amp-books
