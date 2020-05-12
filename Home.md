@@ -72,6 +72,9 @@ http://localhost:9200/_cat/indices
 *  Update a document
 *  Delete a document
 
+
+### Query DSL
+
 ### Algorithems
 Tf–idf or TFIDF, short for term frequency–inverse document frequency
 
