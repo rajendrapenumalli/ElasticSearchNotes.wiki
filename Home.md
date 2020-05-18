@@ -38,6 +38,7 @@
 | 5 | Field | Column |
 | 6 | Document | Row |
 
+![indexing-and-searching](https://github.com/rajendrapenumalli/ElasticSearchNotes/blob/master/indexing-and-searching.jpg)
 ### Another way of analogy
 * MySQL => Databases => Tables => Rows/Columns
 * ElasticSearch => Indices => Types => Documents with Properties
